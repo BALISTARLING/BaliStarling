@@ -1,0 +1,319 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+main{
+    size:5000px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    color: white;
+    background: linear-gradient(steelblue,lightskyblue );
+    text-align: center;
+    font-size: 25px;
+    padding:210px ;
+    top:0
+}
+
+footer{
+    color: white;
+    background: lightskyblue;
+    text-align: left;
+    font-size: 25px;
+    padding:210px ;
+    bottom:0;
+    margin:0;
+    gap:20px;
+    top:3000px;
+}
+
+.girls{
+    float:right ;
+    width: 50%;
+    box-sizing: border-box;
+    display:flex;
+    flex-direction:column;
+    text-align: right;
+}
+
+.boys{
+    float: left;
+    width: 50%;
+    box-sizing: border-box;
+    text-align:left;
+    display:flex;
+    flex-direction:column;
+}
+
+nav{
+    top:0;
+    position: fixed;
+    display:flex;
+    width: 120%;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+a{
+    color:white;
+    text-decoration: none;
+}
+
+.skibidi{
+    text-align: center;
+    margin-left: 30px;
+    display: flex;
+}
+
+.skibidi:hover{
+    background-color: lightblue;
+}
+
+.skibidi2{
+    text-align: center;
+    margin-left: 30px;
+    display: flex;
+}
+
+.skibidi2:hover{
+    background-color: lightblue;
+}
+
+.skibidi3{
+    text-align:center;
+    margin-left:30px;
+    display:flex;
+}
+
+.skibidi3:hover{
+    background-color: lightblue;
+}
+
+.pushthatthingdown{
+    width: 1%;
+}
+
+.card{
+    color: white;
+    background: linear-gradient(steelblue,lightskyblue );
+    text-align: left ;
+    font-size: 15px;
+    margin-top: 40px;
+    margin-left: 40px;
+    margin-right: 40px;
+    border-radius: 5px;
+    margin: 20px;
+    padding: 30px;
+    display:flex;
+    flex-direction:column;
+}
+
+.card img{
+    float:left;
+    width: 50%;
+    border-radius: 10%;
+}
+
+.card text{
+    float: right;
+}
+
+.astaga{
+    color: grey;
+    margin: 30px;
+    line-height: 2;
+}
+
+.astaga2{
+    color: white;
+    margin: 30px;
+    line-height: 2;
+}
+
+.astaga3{
+    color: black;
+    margin: 30px;
+    line-height: 2;
+    text-align: center;
+}
+
+.specialtxt{
+    font-size:20px;
+    transition:0.5s ease;
+}
+
+.specialtxt:hover{
+    font-size:30px;
+}
+
+.lesahur{
+    font-size:20px;
+    transition:0.5s ease;
+}
+
+.lesahur:hover{
+    font-size: 30px;
+}
+
+button{
+    display:flex;
+    width: 20%;
+    background-color: white;
+    left:25%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.row6{
+    top:0;
+    display:flex;
+    flex-direction:column;
+}
+
+.row5{
+    top:600px;
+    display:flex;
+    flex-direction:column;
+}
+
+.row4{
+    top: 1200px;
+    display:flex;
+    flex-direction:column;
+}
+
+.row3{
+    top:1800px;
+    display:flex;
+}
+
+.row2{
+    top:2400px;
+    display:flex;
+    flex-direction:column;
+}
+
+.row1{
+    top:3000px;
+    display:flex;
+    flex-direction:column;
+}
+
+.row2 img{
+    width:300px;
+    height:auto;
+    display:flex;
+    right:50%;
+}
+
+.comfort{
+    background-color:#C89B6D;
+    display:flex;
+    flex-direction: column;
+    padding:30px;
+    border-radius: 10px;
+    gap:20px;
+    transition: 0.3s ease;
+    max-height: 100px;
+}
+
+.comfort:hover{
+    transform: scale(1.1);
+    max-height: 1500px;
+}
+
+.comfort:hover .hiddentxt{
+    opacity:1;
+}
+
+.safety{
+    background-color:#3A6EA5;
+    display:flex;
+    flex-direction: column;
+    padding:30px;
+    border-radius: 10px;
+    gap:20px;
+    transition: 0.3s ease;
+    max-height: 100px;
+}
+
+.safety:hover{
+    transform:scale(1.1);
+    max-height: 1500px;
+}
+
+.safety:hover .hiddentxt{
+    opacity:1;
+}
+
+.flexibility{
+    background-color:#4F8A6B;
+    display:flex;
+    flex-direction: column;
+    padding:30px;
+    border-radius: 10px;
+    gap:20px;
+    transition: 0.5s ease;
+    max-height: 100px;
+}
+
+.flexibility:hover{
+    transform:scale(1.1);
+    max-height: 1500px;
+}
+
+.flexibility:hover .hiddentxt{
+    opacity:1;
+}
+
+.hell{
+    float:left;
+    width: 25vw;
+    box-sizing: border-box;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+}
+
+.purgatory{
+    float:center;
+    width: 25vw;
+    box-sizing: border-box;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+}
+
+.heaven{
+    float: right;
+    width: 25vw;
+    box-sizing: border-box;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+}
+
+.hiddentxt{
+    opacity:0;
+    transition: 0.3s ease;
+    overflow: hidden;
+
+}
+
+html, body{
+    height:100%;
+    margin:0;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+}
+
+main{
+    flex:1;
+}
